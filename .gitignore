@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.env
+.env.local
+.vercel/
+
+# old leftovers, not part of the project
+database/schema.sql
+.gitkeep
